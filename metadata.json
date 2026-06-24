@@ -1,0 +1,6 @@
+{
+  "name": "CivicCare",
+  "description": "A hyperlocal problem-solving platform where citizens report, track, collaborate on, and resolve local community issues using AI-powered insights and gamification.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
